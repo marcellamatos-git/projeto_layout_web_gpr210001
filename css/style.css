@@ -1,7 +1,13 @@
 #geral {
-    width: 1000px;
-    min-height: 100px;
+    width: 600px;
+    min-height: 700px;
     background-color: rgb(165, 124, 204);
     margin: 20px auto;
     padding: 10px;
+}
+
+h3{
+    text-align: center;
+    text-transform: uppercase;
+    color: rgb(125, 8, 234);
 }
