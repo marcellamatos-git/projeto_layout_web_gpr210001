@@ -1,0 +1,7 @@
+#geral {
+    width: 1000px;
+    min-height: 100px;
+    background-color: rgb(165, 124, 204);
+    margin: 20px auto;
+    padding: 10px;
+}
